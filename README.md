@@ -72,7 +72,6 @@ Figures come from the queries in `sql/sales-funnel-analysis.sql`. Rows marked â€
 | **Where channels differ** | Cart-to-purchase rates are similar across sources (51% to 57%), so the gap opens at the first step: **62%** of email visitors add to cart, against **14%** of social visitors |
 | **Speed** | Buyers take **24.6 minutes** on average from first view to purchase: 11.2 minutes to add to cart, then 13.5 minutes to complete the order |
 | **Revenue** | **826 orders** brought in **87,975** in revenue. Average order value is **106.51**, and each visitor is worth **17.60** on average. Every buyer placed exactly one order, so revenue per buyer equals average order value |
-| **Value by channel â€ ** | An email visitor is worth about **34.25**, against 22.20 for paid ads, 18.29 for organic and **7.70** for social. Average order values are similar across channels (101 to 111), so the difference comes from conversion, not basket size |
 
 > **How the funnel is measured:** each stage counts the distinct users who triggered that event. In this dataset every buyer completed all earlier steps, so stage counts nest and conversion rates never exceed 100%. The time analysis covers purchasers only and uses each user's first event of each type, with whole minutes counted by `TIMESTAMP_DIFF`.
 
