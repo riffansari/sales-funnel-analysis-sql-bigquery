@@ -60,9 +60,7 @@ Online businesses can see their traffic and their sales, but not what happens in
 
 The overall conversion rate is **16.5%**, shown as 17% in the query because rates are rounded to whole percentages.
 
-### Sample insights from the data
-
-Figures come from the queries in `sql/sales-funnel-analysis.sql`. Rows marked † were calculated from the underlying data and are not in the current script. Amounts are shown as recorded in the data.
+### Insights from the data
 
 | Area | Finding |
 |---|---|
